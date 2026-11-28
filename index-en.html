@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Generator | CyberHUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Turn a link into a QR code and download it as an image.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="style.css?v=3">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-2YZ7RWL4Y8');
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <nav class="topbar end">
+      <div class="lang">
+        <a href="index-en.html" class="active" aria-current="true">EN</a>
+        <a href="index.html" lang="hy">ՀՅ</a>
+      </div>
+    </nav>
+
+    <header class="brand">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB">
+      <h1>QR Code Generator</h1>
+      <p class="lead">Turn a link into a QR code and download it as an image</p>
+    </header>
+
+    <form id="qr-form" class="qr-form">
+      <div class="field">
+        <label for="qr-text">Link or text</label>
+        <input id="qr-text" class="text-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://cyberhub.am">
+      </div>
+
+      <fieldset class="chips">
+        <legend>Image size</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="size" value="200"> 200 px</label>
+          <label class="chip"><input type="radio" name="size" value="300" checked> 300 px</label>
+          <label class="chip"><input type="radio" name="size" value="500"> 500 px</label>
+          <label class="chip"><input type="radio" name="size" value="1000"> 1000 px</label>
+        </div>
+      </fieldset>
+
+      <div id="qr-preview" class="qr-preview" aria-live="polite"></div>
+      <p id="qr-error" class="form-error" role="alert"></p>
+
+      <div class="qr-actions">
+        <a id="qr-download" class="btn btn-primary" aria-disabled="true">Download PNG</a>
+      </div>
+    </form>
+
+    <p class="note">For help from the CyberHUB support desk, write to <a href="mailto:support@cyberhub.am">support@cyberhub.am</a>
+      or call <a href="tel:+37495938363">+374 95 93 83 63</a>.</p>
+  </main>
+  <script src="vendor/qrcodejs/qrcode.min.js"></script>
+  <script src="js/script.js?v=3"></script>
+</body>
+
+</html>
